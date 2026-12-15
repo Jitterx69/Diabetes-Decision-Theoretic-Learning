@@ -1,5 +1,6 @@
 # Diabetes Decision-Theoretic Learning
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25226151.svg)](https://doi.org/10.5281/zenodo.25226151)
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Computing](https://img.shields.io/badge/Computing-CPU%20compatible-green)
 ![Research](https://img.shields.io/badge/Research-cross--sectional%20survey-purple)
