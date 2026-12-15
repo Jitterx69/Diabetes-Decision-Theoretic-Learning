@@ -1,0 +1,514 @@
+{
+  "runs": [
+    {
+      "command": "ablation",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/ablation/6cd025abc666-d0850e64",
+      "error": null,
+      "config_sha256": "6cd025abc666658fd474a566a870168a5b7b50a8d024e33fef74f1c0ad718aef"
+    },
+    {
+      "command": "analytical",
+      "profile": "development",
+      "status": "failed",
+      "classification": "Failed experiment",
+      "path": "outputs/runs/analytical/0ce71e1b4331-075dd287",
+      "error": "ImportError(\"Missing optional dependency 'Jinja2'. DataFrame.style requires jinja2. Use pip or conda to install Jinja2.\")",
+      "config_sha256": "0ce71e1b433112fb1a131fdb25fd608aa2764209fdc0ef0393c8d1c7750e09c8"
+    },
+    {
+      "command": "analytical",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Analytical mathematical result",
+      "path": "outputs/runs/analytical/0ce71e1b4331-c2ad1a47",
+      "error": null,
+      "config_sha256": "0ce71e1b433112fb1a131fdb25fd608aa2764209fdc0ef0393c8d1c7750e09c8"
+    },
+    {
+      "command": "analytical",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Analytical mathematical result",
+      "path": "outputs/runs/analytical/4fdb214e941c-8ac23045",
+      "error": null,
+      "config_sha256": "4fdb214e941c2bca2d727a479c29a390da92610c49828e24c0744665993009f3"
+    },
+    {
+      "command": "benchmark",
+      "profile": "publication",
+      "status": "completed",
+      "classification": "Synthetic numerical result",
+      "path": "outputs/runs/benchmark/1bfcae3506bc-8d00c79b",
+      "error": null,
+      "config_sha256": "1bfcae3506bc5c1a8a1fdbc154a6e8432e59e9a44cb97e7e88af90af1cc89cb0"
+    },
+    {
+      "command": "benchmark",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Synthetic numerical result",
+      "path": "outputs/runs/benchmark/6178e8d0f55b-7f99b5b9",
+      "error": null,
+      "config_sha256": "6178e8d0f55b68b18228a007dad0e6bd23be64aa37d895842728e9c2372fd1ce"
+    },
+    {
+      "command": "benchmark",
+      "profile": "smoke",
+      "status": "completed",
+      "classification": "Synthetic numerical result",
+      "path": "outputs/runs/benchmark/941f6f4bd8fc-a5ff317a",
+      "error": null,
+      "config_sha256": "941f6f4bd8fc11e6c24ea7dbf2feecaf11a8f11971c3c502074b8194ffea5d37"
+    },
+    {
+      "command": "benchmark-models",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/benchmark-models/e0b4ad1c4724-1e8eed61",
+      "error": null,
+      "config_sha256": "e0b4ad1c4724f2388170d6193362e11e125da061f26be62adf7f68ae9fdfed1f"
+    },
+    {
+      "command": "calibration",
+      "profile": "development",
+      "status": "failed",
+      "classification": "Failed experiment",
+      "path": "outputs/runs/calibration/7efeb0e0d7bf-44aed0ea",
+      "error": "MissingDataError('exog contains inf or nans')",
+      "config_sha256": "7efeb0e0d7bfae6ba0b99442570b353f33612a3ce364c5361beedd38245c21ce"
+    },
+    {
+      "command": "calibration",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/calibration/7efeb0e0d7bf-ef578206",
+      "error": null,
+      "config_sha256": "7efeb0e0d7bfae6ba0b99442570b353f33612a3ce364c5361beedd38245c21ce"
+    },
+    {
+      "command": "comorbidity",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/comorbidity/29b874963abf-03007634",
+      "error": null,
+      "config_sha256": "29b874963abfaeeed2490b85e74d8b1e31a28bc51724e0fee617d1168a80a5fd"
+    },
+    {
+      "command": "data-integrity",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/data-integrity/c252aae12a43-3f738a5a",
+      "error": null,
+      "config_sha256": "c252aae12a43cf45c4fda3aa9f5bcba943a369d630d7daef755fa6d20a64ec96"
+    },
+    {
+      "command": "demographics",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/demographics/d69429bf7294-934821b3",
+      "error": null,
+      "config_sha256": "d69429bf7294c8ba7b5a88a5b86109a649849e2e042444a773ee730f0b5f49a6"
+    },
+    {
+      "command": "duplicate-sensitivity",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/duplicate-sensitivity/25b4a787bfbe-8111ddba",
+      "error": null,
+      "config_sha256": "25b4a787bfbe227ec10c2f35ea14020950f35f7419052d1e4632847d102e9a63"
+    },
+    {
+      "command": "explain",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/explain/07f08f000309-0355cf9b",
+      "error": null,
+      "config_sha256": "07f08f000309bd1278c37468f907268075bef21fa6c45ad51f96b87be445f712"
+    },
+    {
+      "command": "feature-sensitivity",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/feature-sensitivity/1b5bd728d56d-5f9f3689",
+      "error": null,
+      "config_sha256": "1b5bd728d56d04ebce1adbdc89120c97232506ddecf20d2bb936875d5dddb5c0"
+    },
+    {
+      "command": "figures",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/figures/40b9538a95a7-26cdd269",
+      "error": null,
+      "config_sha256": "40b9538a95a780a39aa92ce94e01d3f5e7014fef195cd3d3f0f7a09a755f9566"
+    },
+    {
+      "command": "figures",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/figures/40b9538a95a7-570d4e05",
+      "error": null,
+      "config_sha256": "40b9538a95a780a39aa92ce94e01d3f5e7014fef195cd3d3f0f7a09a755f9566"
+    },
+    {
+      "command": "figures",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/figures/57128ec35409-e061187a",
+      "error": null,
+      "config_sha256": "57128ec3540994c00beb92c5c4846689466a500157654319e838475a6908d73b"
+    },
+    {
+      "command": "figures",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/figures/8395e0c49955-6485472e",
+      "error": null,
+      "config_sha256": "8395e0c49955f8e5b742e9e30333c603756e7b2e6e19718ac4257c80093966e1"
+    },
+    {
+      "command": "full-cdf",
+      "profile": "publication",
+      "status": "completed",
+      "classification": "Monte Carlo simulation result",
+      "path": "outputs/runs/full-cdf/3765f4f0db45-87d76431",
+      "error": null,
+      "config_sha256": "3765f4f0db45268ba442e1950e85929508014d260fe4687e48b675265eccf865"
+    },
+    {
+      "command": "full-cdf",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Monte Carlo simulation result",
+      "path": "outputs/runs/full-cdf/ff7b58521fd6-82c2741d",
+      "error": null,
+      "config_sha256": "ff7b58521fd6c050c2c570056df7fb5a05030e7abfe403e7a0ff2e6fabff72e2"
+    },
+    {
+      "command": "historical",
+      "profile": "development",
+      "status": "failed",
+      "classification": "Failed experiment",
+      "path": "outputs/runs/historical/e66a44ac6956-88e24f2d",
+      "error": "ImportError(\"Missing optional dependency 'Jinja2'. DataFrame.style requires jinja2. Use pip or conda to install Jinja2.\")",
+      "config_sha256": "e66a44ac6956702525f306b2c079c0285c8682a70ae867f82589890d8a9e70c3"
+    },
+    {
+      "command": "historical",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/historical/fe25f3904285-bf24305f",
+      "error": null,
+      "config_sha256": "fe25f39042856e77f5e517d4accb300df5f3caceb201e3a9b1edd314e21c6103"
+    },
+    {
+      "command": "internal",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/internal/cc9e3c3ad15b-69562642",
+      "error": null,
+      "config_sha256": "cc9e3c3ad15b854a2efe7715b2a05536714afb8aefd0ab9de639a3dbf1d7a084"
+    },
+    {
+      "command": "manuscript-tables",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/manuscript-tables/2383e92d90f1-a67e666f",
+      "error": null,
+      "config_sha256": "2383e92d90f14c7c91d42260aee2deb586bc49015f58428848a0bf08574ca129"
+    },
+    {
+      "command": "manuscript-tables",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/manuscript-tables/4bf42f97546d-b2a8ba48",
+      "error": null,
+      "config_sha256": "4bf42f97546ded56111359fe91eed3b5dc3fb7304f462d1e9c2c38f0eefa6c7e"
+    },
+    {
+      "command": "monte-carlo",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Monte Carlo simulation result",
+      "path": "outputs/runs/monte-carlo/0991bdd0b0f5-17508ad8",
+      "error": null,
+      "config_sha256": "0991bdd0b0f503ba2d1d7a7e0d9cbe20f71bfbd27163b03abfa2a5afdf4d3b1e"
+    },
+    {
+      "command": "monte-carlo",
+      "profile": "smoke",
+      "status": "completed",
+      "classification": "Monte Carlo simulation result",
+      "path": "outputs/runs/monte-carlo/7e603b1faaf7-80551ab1",
+      "error": null,
+      "config_sha256": "7e603b1faaf7a1f8e192f97727f0115a63c1dd2cce4299ffb538738082a8e10b"
+    },
+    {
+      "command": "monte-carlo",
+      "profile": "publication",
+      "status": "completed",
+      "classification": "Monte Carlo simulation result",
+      "path": "outputs/runs/monte-carlo/e1c58a9ee19d-14d21dbd",
+      "error": null,
+      "config_sha256": "e1c58a9ee19dda3aa0aae97d72957100c9f2b302365c609982ccf89918cd2085"
+    },
+    {
+      "command": "optimize",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/optimize/c44165c17c75-bb00b985",
+      "error": null,
+      "config_sha256": "c44165c17c753e48821d678991fab76079b44cbfc7e4c2e72594355e15ac244c"
+    },
+    {
+      "command": "reliance",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/reliance/9a48fea48cb0-d6fc908b",
+      "error": null,
+      "config_sha256": "9a48fea48cb0c0f5b5c0581e58f63070f5c2af9f311f0b09ce6f3604b60394d8"
+    },
+    {
+      "command": "smoke",
+      "profile": "smoke",
+      "status": "completed",
+      "classification": "Synthetic numerical result",
+      "path": "outputs/runs/smoke/68f5b6eb35c9-1a387a85",
+      "error": null,
+      "config_sha256": "68f5b6eb35c941c8534d53047d638fae1b19afef9ee09f429d1a68907d5ceb06"
+    },
+    {
+      "command": "smoke",
+      "profile": "smoke",
+      "status": "completed",
+      "classification": "Synthetic numerical result",
+      "path": "outputs/runs/smoke/81d34922f6a6-e0822c15",
+      "error": null,
+      "config_sha256": "81d34922f6a6873166a4bceb3516dbf0ef9a6ee6828c0189e7bc3dea9f208d27"
+    },
+    {
+      "command": "stress",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Synthetic numerical result",
+      "path": "outputs/runs/stress/081f2eba3883-78522998",
+      "error": null,
+      "config_sha256": "081f2eba3883c609f189fd293d3063a7f52729c4de537c00e38c19772c011711"
+    },
+    {
+      "command": "survey",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/survey/ab7b5ccd12c2-a680b6a6",
+      "error": null,
+      "config_sha256": "ab7b5ccd12c25663b2b3c963543083df2db5731f7ae4de4704c69c6d372ebd4e"
+    },
+    {
+      "command": "survey-joint",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/survey-joint/3883e0144297-befe656c",
+      "error": null,
+      "config_sha256": "3883e0144297e9ba8e624d8a7e85447ba79e197ccef2e6f9937877f549e6c18b"
+    },
+    {
+      "command": "train",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/train/b3a030d81ee0-8f51fe81",
+      "error": null,
+      "config_sha256": "b3a030d81ee0fc7ae46bc7a08518ce60fe98ac67f244490b76f7111bbdf4dcb1"
+    },
+    {
+      "command": "validate-data",
+      "profile": "development",
+      "status": "completed",
+      "classification": "Newly computed empirical result",
+      "path": "outputs/runs/validate-data/7531813af535-399e5511",
+      "error": null,
+      "config_sha256": "7531813af535a06ac9bd754d4894ab89748d8815b927823f742152e0779adeb3"
+    }
+  ],
+  "tables": {
+    "Analytical verification": "outputs/runs/analytical/4fdb214e941c-8ac23045/solver_results.csv",
+    "Historical cohort replication": "outputs/runs/historical/fe25f3904285-bf24305f/cohort.csv",
+    "Historical extended benchmark": "outputs/runs/historical/fe25f3904285-bf24305f/historical_metrics.csv",
+    "Survey cohort flow": "outputs/runs/data-integrity/c252aae12a43-3f738a5a/cohort_flow.csv",
+    "Calibration selection": "outputs/runs/train/b3a030d81ee0-8f51fe81/calibration_selection.csv",
+    "Calibration on the policy sample": "outputs/runs/calibration/7efeb0e0d7bf-ef578206/calibration_diagnostics.csv",
+    "Feature availability": "outputs/runs/feature-sensitivity/1b5bd728d56d-5f9f3689/feature_sensitivity.csv",
+    "Stratified survey comorbidity association": "outputs/runs/survey-joint/3883e0144297-befe656c/survey_joint_associations.csv",
+    "Held-out internal contrasts": "outputs/runs/internal/cc9e3c3ad15b-69562642/primary_contrasts.csv",
+    "Constraint ablations": "outputs/runs/ablation/6cd025abc666-d0850e64/ablations.csv",
+    "Historical explanation agreement": "outputs/runs/explain/07f08f000309-0355cf9b/stability.csv",
+    "Comorbidity associations": "outputs/runs/comorbidity/29b874963abf-03007634/marginal_associations.csv",
+    "Joint standardized prevalence": "outputs/runs/comorbidity/29b874963abf-03007634/standardized.csv",
+    "development_policy": "outputs/runs/optimize/c44165c17c75-bb00b985/policy.json",
+    "monte-carlo": "outputs/runs/monte-carlo/e1c58a9ee19d-14d21dbd/simulation_summary.csv",
+    "benchmark": "outputs/runs/benchmark/1bfcae3506bc-8d00c79b/benchmark_summary.csv",
+    "full_CDF": "outputs/runs/full-cdf/3765f4f0db45-87d76431/full_cdf_coverage.csv",
+    "historical_comparison": "outputs/runs/manuscript-tables/2383e92d90f1-8a970950/historical_comparison.csv",
+    "response_crosswalk": "outputs/runs/historical/fe25f3904285-bf24305f/response_crosswalk.csv"
+  },
+  "figures": [
+    {
+      "number": "01",
+      "experiment": "E03\u2013E08",
+      "classification": "Analytical mathematical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure01.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure01.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure01.json"
+    },
+    {
+      "number": "02",
+      "experiment": "E05/E09",
+      "classification": "Analytical mathematical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure02.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure02.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure02.json"
+    },
+    {
+      "number": "03",
+      "experiment": "E05/E09",
+      "classification": "Synthetic numerical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure03.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure03.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure03.json"
+    },
+    {
+      "number": "04",
+      "experiment": "E05/E09",
+      "classification": "Analytical mathematical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure04.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure04.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure04.json"
+    },
+    {
+      "number": "05",
+      "experiment": "E05/E09",
+      "classification": "Analytical mathematical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure05.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure05.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure05.json"
+    },
+    {
+      "number": "06",
+      "experiment": "E05/E09",
+      "classification": "Analytical mathematical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure06.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure06.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure06.json"
+    },
+    {
+      "number": "07",
+      "experiment": "E01",
+      "classification": "Newly computed empirical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure07.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure07.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure07.json"
+    },
+    {
+      "number": "08",
+      "experiment": "E04",
+      "classification": "Newly computed empirical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure08.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure08.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure08.json"
+    },
+    {
+      "number": "09",
+      "experiment": "E05",
+      "classification": "Newly computed empirical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure09.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure09.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure09.json"
+    },
+    {
+      "number": "10",
+      "experiment": "E05/E09",
+      "classification": "Newly computed empirical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure10.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure10.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure10.json"
+    },
+    {
+      "number": "11",
+      "experiment": "E08",
+      "classification": "Newly computed empirical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure11.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure11.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure11.json"
+    },
+    {
+      "number": "12",
+      "experiment": "E06",
+      "classification": "Monte Carlo simulation result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure12.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure12.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure12.json"
+    },
+    {
+      "number": "13",
+      "experiment": "E07",
+      "classification": "Synthetic numerical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure13.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure13.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure13.json"
+    },
+    {
+      "number": "14",
+      "experiment": "E05",
+      "classification": "Newly computed empirical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure14.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure14.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure14.json"
+    },
+    {
+      "number": "16",
+      "experiment": "E09",
+      "classification": "Newly computed empirical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure16.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure16.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure16.json"
+    },
+    {
+      "number": "17",
+      "experiment": "E10",
+      "classification": "Newly computed empirical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure17.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure17.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure17.json"
+    },
+    {
+      "number": "18",
+      "experiment": "E11",
+      "classification": "Newly computed empirical result",
+      "source": "outputs/runs/figures/40b9538a95a7-26cdd269/figure18.csv",
+      "pdf": "outputs/runs/figures/40b9538a95a7-26cdd269/figure18.pdf",
+      "manifest": "outputs/runs/figures/40b9538a95a7-26cdd269/figure18.json"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+architecture,params,average_precision
+xgb,"{'learning_rate': 0.03, 'max_depth': 3, 'n_estimators': 150}",0.3419503926568721
+xgb,"{'learning_rate': 0.03, 'max_depth': 3, 'n_estimators': 300}",0.342910789266834
+xgb,"{'learning_rate': 0.03, 'max_depth': 5, 'n_estimators': 150}",0.34296847304208794
+xgb,"{'learning_rate': 0.03, 'max_depth': 5, 'n_estimators': 300}",0.34349977941641
+xgb,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 150}",0.3425208817639491
+xgb,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 300}",0.34321207890265065
+xgb,"{'learning_rate': 0.05, 'max_depth': 5, 'n_estimators': 150}",0.343458556452872
+xgb,"{'learning_rate': 0.05, 'max_depth': 5, 'n_estimators': 300}",0.34325088400530274

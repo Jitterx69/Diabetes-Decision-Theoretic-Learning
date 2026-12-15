@@ -1,0 +1,7 @@
+{
+  "caption": "Historical attribution and permutation importance for seven leading features. The right panel shows the held-out fraction whose decision changes between group and matched thresholds.",
+  "classification": "Newly computed empirical result",
+  "experiment": "E10",
+  "source": "figure17.csv",
+  "source_sha256": "fb4da4ed47487753b47bbb5a273e2740baebc8594874f25dddac4ea7fe135a26"
+}

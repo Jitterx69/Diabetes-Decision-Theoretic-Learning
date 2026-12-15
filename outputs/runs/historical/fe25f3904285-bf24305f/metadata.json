@@ -1,0 +1,107 @@
+{
+  "classification": "Newly computed empirical result",
+  "status": "completed",
+  "profile": "development",
+  "config_sha256": "fe25f39042856e77f5e517d4accb300df5f3caceb201e3a9b1edd314e21c6103",
+  "started": "2026-12-14T17:02:38.257889+00:00",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "commit": "HEAD",
+    "packages": {
+      "wrapt": "2.5.2",
+      "formulaic": "1.2.2",
+      "iniconfig": "2.3.1",
+      "threadpoolctl": "3.8.0",
+      "pyparsing": "3.3.3",
+      "kiwisolver": "1.5.1",
+      "tabulate": "0.10.0",
+      "networkx": "3.7",
+      "narwhals": "2.31.0",
+      "python-dateutil": "4.0.0",
+      "sklearn-compat": "0.1.7",
+      "shap": "0.54.1",
+      "tqdm": "4.70.1",
+      "packaging": "26.4",
+      "joblib": "1.6.0",
+      "slicer": "0.0.8",
+      "pytz": "2026.6",
+      "cloudpickle": "3.1.3",
+      "ruff": "0.17.7",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "patsy": "1.0.3",
+      "pluggy": "1.7.0",
+      "interface_meta": "2.0.1",
+      "PyYAML": "6.0.3",
+      "setuptools": "84.2.1",
+      "lightgbm": "4.7.0",
+      "contourpy": "1.4.0",
+      "psutil": "7.2.2",
+      "xgboost-cpu": "3.4.1",
+      "scipy": "1.17.0",
+      "pytest": "9.2.0",
+      "cycler": "0.12.1",
+      "pillow": "13.0.0",
+      "Jinja2": "3.1.6",
+      "pandas": "2.2.3",
+      "pip": "25.0.1",
+      "statsmodels": "0.15.0",
+      "pyarrow": "26.0.1",
+      "Pygments": "2.21.0",
+      "matplotlib": "3.10.8",
+      "fonttools": "4.69.1",
+      "numpy": "2.3.5",
+      "imbalanced-learn": "0.14.2",
+      "MarkupSafe": "3.0.4",
+      "scikit-learn": "1.8.0"
+    },
+    "source_tree_sha256": "b13e46ad2e3d4955f73699833a4683ca4f04d2651fa27f0dfe1cc265e3a78d4b"
+  },
+  "data_manifests": {
+    "historical.json": {
+      "source_url": "https://www.kaggle.com/api/v1/datasets/download/alexteboul/diabetes-health-indicators-dataset",
+      "ingestion": "local",
+      "sha256": "ecbd65727a3b9b730bfd3ba547a181767522f1188fb16077e885945c1030f046",
+      "timestamp_utc": "2026-12-14T16:59:44.853364+00:00",
+      "members": [
+        "diabetes_012_health_indicators_BRFSS2015.csv",
+        "diabetes_binary_5050split_health_indicators_BRFSS2015.csv",
+        "diabetes_binary_health_indicators_BRFSS2015.csv"
+      ],
+      "bytes": 6324278
+    },
+    "2019.json": {
+      "source_url": "https://www.cdc.gov/brfss/annual_data/2019/files/LLCP2019XPT.zip",
+      "ingestion": "local",
+      "sha256": "67f64f88ba45faf7c6e73341e75ee392e525c672fcadd5a6618bf5c4fffba304",
+      "timestamp_utc": "2026-12-14T16:59:49.998716+00:00",
+      "members": [
+        "LLCP2019.XPT "
+      ],
+      "bytes": 97972814
+    },
+    "2015.json": {
+      "source_url": "https://www.cdc.gov/brfss/annual_data/2015/files/LLCP2015XPT.zip",
+      "ingestion": "local",
+      "sha256": "38bfd48c64b99328c67feac36cedfff6f2991d49e89c4ffd549083cb626764f0",
+      "timestamp_utc": "2026-12-14T16:59:47.427561+00:00",
+      "members": [
+        "LLCP2015.XPT "
+      ],
+      "bytes": 98843355
+    },
+    "2023.json": {
+      "source_url": "https://www.cdc.gov/brfss/annual_data/2023/files/LLCP2023XPT.zip",
+      "ingestion": "local",
+      "sha256": "d1ab80e4806a1d07bd3e40ec78c971ad9ff920f3ea5f6049780aeaa41ff31f43",
+      "timestamp_utc": "2026-12-14T16:59:52.612841+00:00",
+      "members": [
+        "LLCP2023.XPT "
+      ],
+      "bytes": 93237818
+    }
+  },
+  "partition_checksums": {},
+  "finished": "2026-12-14T17:09:29.447234+00:00"
+}

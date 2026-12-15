@@ -1,0 +1,7 @@
+{
+  "caption": "Policy-estimation ablations. Each objective uses the constraints and coefficients of its own configuration.",
+  "classification": "Newly computed empirical result",
+  "experiment": "E09",
+  "source": "figure16.csv",
+  "source_sha256": "50f5972d01a0495fc75ec6e52e9e009339b322de054ca9f6f47a4f6bf9a4ce66"
+}

@@ -1,0 +1,21 @@
+\begin{tabular}{llr}
+\toprule
+architecture & params & average\_precision \\
+\midrule
+xgb & \{'learning\_rate': 0.03, 'max\_depth': 3, 'n\_estimators': 150\} & 0.401611 \\
+xgb & \{'learning\_rate': 0.03, 'max\_depth': 3, 'n\_estimators': 300\} & 0.402373 \\
+xgb & \{'learning\_rate': 0.03, 'max\_depth': 5, 'n\_estimators': 150\} & 0.402256 \\
+xgb & \{'learning\_rate': 0.03, 'max\_depth': 5, 'n\_estimators': 300\} & 0.402539 \\
+xgb & \{'learning\_rate': 0.05, 'max\_depth': 3, 'n\_estimators': 150\} & 0.401859 \\
+xgb & \{'learning\_rate': 0.05, 'max\_depth': 3, 'n\_estimators': 300\} & 0.402762 \\
+xgb & \{'learning\_rate': 0.05, 'max\_depth': 5, 'n\_estimators': 150\} & 0.402596 \\
+xgb & \{'learning\_rate': 0.05, 'max\_depth': 5, 'n\_estimators': 300\} & 0.402072 \\
+lr & \{'C': 0.25\} & 0.375291 \\
+lr & \{'C': 1\} & 0.375291 \\
+lr & \{'C': 4\} & 0.375291 \\
+lgb & \{'learning\_rate': 0.03, 'num\_leaves': 15\} & 0.402987 \\
+lgb & \{'learning\_rate': 0.03, 'num\_leaves': 31\} & 0.402517 \\
+lgb & \{'learning\_rate': 0.05, 'num\_leaves': 15\} & 0.40237 \\
+lgb & \{'learning\_rate': 0.05, 'num\_leaves': 31\} & 0.401377 \\
+\bottomrule
+\end{tabular}

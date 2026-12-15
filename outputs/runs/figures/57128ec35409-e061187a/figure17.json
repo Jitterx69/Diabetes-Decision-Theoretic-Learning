@@ -1,0 +1,7 @@
+{
+  "caption": "Historical XGBoost attribution on the prespecified random test subsample. Values describe model reliance.",
+  "classification": "Newly computed empirical result",
+  "experiment": "E10",
+  "source": "figure17.csv",
+  "source_sha256": "8e1fcab7ca0befc81e99efa2cab0e404f91bc8ad14565b708723a858acf3dbfd"
+}

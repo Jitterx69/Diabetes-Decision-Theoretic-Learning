@@ -1,0 +1,80 @@
+configuration,model,metric,reported,computed,absolute_discrepancy,relative_discrepancy,status,interpretation
+initial,Logistic Regression,Accuracy,0.7693,,,,original configuration unspecified,Reported only
+initial,Logistic Regression,Precision,0.3602,,,,original configuration unspecified,Reported only
+initial,Logistic Regression,Recall,0.6548,,,,original configuration unspecified,Reported only
+initial,Logistic Regression,F1-score,0.4648,,,,original configuration unspecified,Reported only
+initial,Logistic Regression,ROC-AUC,0.8106,,,,original configuration unspecified,Reported only
+initial,Logistic Regression,PR-AUC,0.4121,,,,original configuration unspecified,Reported only
+initial,Decision Tree,Accuracy,0.7718,,,,original configuration unspecified,Reported only
+initial,Decision Tree,Precision,0.3596,,,,original configuration unspecified,Reported only
+initial,Decision Tree,Recall,0.6297,,,,original configuration unspecified,Reported only
+initial,Decision Tree,F1-score,0.4577,,,,original configuration unspecified,Reported only
+initial,Decision Tree,ROC-AUC,0.7997,,,,original configuration unspecified,Reported only
+initial,Decision Tree,PR-AUC,0.416,,,,original configuration unspecified,Reported only
+initial,Random Forest,Accuracy,0.7925,,,,original configuration unspecified,Reported only
+initial,Random Forest,Precision,0.3847,,,,original configuration unspecified,Reported only
+initial,Random Forest,Recall,0.5947,,,,original configuration unspecified,Reported only
+initial,Random Forest,F1-score,0.4672,,,,original configuration unspecified,Reported only
+initial,Random Forest,ROC-AUC,0.8118,,,,original configuration unspecified,Reported only
+initial,Random Forest,PR-AUC,0.4303,,,,original configuration unspecified,Reported only
+initial,XGBoost,Accuracy,0.7921,,,,original configuration unspecified,Reported only
+initial,XGBoost,Precision,0.3873,,,,original configuration unspecified,Reported only
+initial,XGBoost,Recall,0.6182,,,,original configuration unspecified,Reported only
+initial,XGBoost,F1-score,0.4763,,,,original configuration unspecified,Reported only
+initial,XGBoost,ROC-AUC,0.82,,,,original configuration unspecified,Reported only
+initial,XGBoost,PR-AUC,0.4485,,,,original configuration unspecified,Reported only
+initial,Hybrid Stacking,Accuracy,0.7898,,,,original configuration unspecified,Reported only
+initial,Hybrid Stacking,Precision,0.3827,,,,original configuration unspecified,Reported only
+initial,Hybrid Stacking,Recall,0.6103,,,,original configuration unspecified,Reported only
+initial,Hybrid Stacking,F1-score,0.4704,,,,original configuration unspecified,Reported only
+initial,Hybrid Stacking,ROC-AUC,0.8165,,,,original configuration unspecified,Reported only
+initial,Hybrid Stacking,PR-AUC,0.4416,,,,original configuration unspecified,Reported only
+extended,Logistic Regression,Thr.,0.21,0.2099999999999999,8.326672684688674e-17,3.9650822308041307e-16,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Logistic Regression,Accuracy,0.7753,0.7704107201220176,0.004889279877982378,0.006306307078527509,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Logistic Regression,Precision,0.3661,0.3579159935379644,0.008184006462035598,0.02235456558873422,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Logistic Regression,Recall,0.6413,0.6312865080495798,0.010013491950420228,0.015614364494651846,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Logistic Regression,F1-score,0.4661,0.4568276715294603,0.009272328470539715,0.01989343160381831,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Logistic Regression,ROC-AUC,0.8103,0.8069696863397295,0.0033303136602704786,0.004109976132630481,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Logistic Regression,PR-AUC,0.4141,0.4080451647277795,0.0060548352722205045,0.014621674166192958,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Decision Tree,Thr.,0.22,0.19,0.03,0.13636363636363635,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Decision Tree,Accuracy,0.7861,0.7731125394923194,0.012987460507680626,0.016521384693653003,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Decision Tree,Precision,0.3739,0.3600296931705707,0.013870306829429302,0.03709630069384676,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Decision Tree,Recall,0.5911,0.6218834591822197,0.030783459182219697,0.0520782594860763,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Decision Tree,F1-score,0.4581,0.4560413728255759,0.0020586271744241214,0.0044938379708014,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Decision Tree,ROC-AUC,0.8001,0.7959989679212249,0.004101032078775102,0.00512564939229484,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Decision Tree,PR-AUC,0.4075,0.3979244645216915,0.009575535478308472,0.02349824657253613,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Random Forest,Thr.,0.23,0.2499999999999999,0.01999999999999988,0.0869565217391299,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Random Forest,Accuracy,0.7841,0.7987144569125177,0.014614456912517726,0.018638511557859616,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Random Forest,Precision,0.3778,0.392625568566728,0.014825568566727954,0.039241843744647835,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Random Forest,Recall,0.6357,0.5780025644678729,0.05769743553212714,0.09076205054605496,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Random Forest,F1-score,0.4739,0.4676118026740433,0.0062881973259567014,0.013269038459499265,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Random Forest,ROC-AUC,0.8159,0.8122010625664812,0.0036989374335187897,0.004533567144893724,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Random Forest,PR-AUC,0.4415,0.4323782386638236,0.009121761336176426,0.0206608410785423,computed,"Split order, PR integration and historical software versions unresolved"
+extended,XGBoost,Thr.,0.24,0.2499999999999999,0.009999999999999898,0.04166666666666624,computed,"Split order, PR integration and historical software versions unresolved"
+extended,XGBoost,Accuracy,0.7915,0.7979082688746051,0.006408268874605105,0.008096359917378528,computed,"Split order, PR integration and historical software versions unresolved"
+extended,XGBoost,Precision,0.3873,0.393040015171629,0.0057400151716290315,0.014820591716057402,computed,"Split order, PR integration and historical software versions unresolved"
+extended,XGBoost,Recall,0.6237,0.5905399629576863,0.03316003704231374,0.053166645891155585,computed,"Split order, PR integration and historical software versions unresolved"
+extended,XGBoost,F1-score,0.4779,0.4719612866495872,0.005938713350412794,0.012426686232292936,computed,"Split order, PR integration and historical software versions unresolved"
+extended,XGBoost,ROC-AUC,0.8194,0.8166858506039953,0.0027141493960046725,0.0033123619672988437,computed,"Split order, PR integration and historical software versions unresolved"
+extended,XGBoost,PR-AUC,0.447,0.4373267695211755,0.009673230478824513,0.021640336641665574,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Hybrid Stacking,Thr.,0.18,0.18,0.0,0.0,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Hybrid Stacking,Accuracy,0.7857,0.7869266804662818,0.0012266804662818265,0.0015612580708690678,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Hybrid Stacking,Precision,0.3808,0.3806434872859366,0.00015651271406341705,0.0004110102785278809,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Hybrid Stacking,Recall,0.641,0.6270123949280524,0.013987605071947629,0.02182153677370925,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Hybrid Stacking,F1-score,0.4777,0.4737097034605242,0.003990296539475802,0.008353143268737286,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Hybrid Stacking,ROC-AUC,0.8194,0.8162354943538742,0.0031645056461258037,0.0038619790653231676,computed,"Split order, PR integration and historical software versions unresolved"
+extended,Hybrid Stacking,PR-AUC,0.4473,0.4378144367768901,0.009485563223109894,0.021206266986608303,computed,"Split order, PR integration and historical software versions unresolved"
+extended,LightGBM,Thr.,0.25,0.2099999999999999,0.04000000000000009,0.16000000000000036,computed,"Split order, PR integration and historical software versions unresolved"
+extended,LightGBM,Accuracy,0.7967,0.7698224207430003,0.02687757925699963,0.033736135630726284,computed,"Split order, PR integration and historical software versions unresolved"
+extended,LightGBM,Precision,0.3933,0.362777734768135,0.030522265231864965,0.07760555614509272,computed,"Split order, PR integration and historical software versions unresolved"
+extended,LightGBM,Recall,0.6069,0.6676164695825616,0.060716469582561605,0.10004361440527534,computed,"Split order, PR integration and historical software versions unresolved"
+extended,LightGBM,F1-score,0.4773,0.4701043338683788,0.007195666131621203,0.01507577232688289,computed,"Split order, PR integration and historical software versions unresolved"
+extended,LightGBM,ROC-AUC,0.8185,0.8151611263100913,0.0033388736899087057,0.004079259242405261,computed,"Split order, PR integration and historical software versions unresolved"
+extended,LightGBM,PR-AUC,0.4445,0.4338896098800212,0.01061039011997883,0.02387039397070603,computed,"Split order, PR integration and historical software versions unresolved"
+extended,MLP,Thr.,0.24,0.24,0.0,0.0,computed,"Split order, PR integration and historical software versions unresolved"
+extended,MLP,Accuracy,0.7823,0.7873842466499619,0.005084246649961877,0.0064991009203142994,computed,"Split order, PR integration and historical software versions unresolved"
+extended,MLP,Precision,0.375,0.3793498370187648,0.0043498370187647906,0.011599565383372775,computed,"Split order, PR integration and historical software versions unresolved"
+extended,MLP,Recall,0.6347,0.6134777033765494,0.021222296623450654,0.033436736447850404,computed,"Split order, PR integration and historical software versions unresolved"
+extended,MLP,F1-score,0.4714,0.4688078388677191,0.00259216113228089,0.0054988568779823725,computed,"Split order, PR integration and historical software versions unresolved"
+extended,MLP,ROC-AUC,0.8169,0.8128319329213001,0.0040680670786998885,0.004979883803035731,computed,"Split order, PR integration and historical software versions unresolved"
+extended,MLP,PR-AUC,0.4379,0.4281671741394676,0.009732825860532424,0.022226138069267924,computed,"Split order, PR integration and historical software versions unresolved"

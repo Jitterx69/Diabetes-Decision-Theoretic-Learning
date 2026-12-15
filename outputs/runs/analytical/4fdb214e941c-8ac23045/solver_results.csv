@@ -1,0 +1,13 @@
+problem,solver,objective,thresholds,feasible,status
+population,enumeration,0.22053382020868662,"[0.5, 0.5]",37.0,optimal
+population,MILP,0.22053382020868662,"[0.5, 0.5]",,optimal
+population,cumulative LP,0.22053382020868662,"[0.5, 0.5]",,optimal
+population,minimum cut,0.22053382020868662,"[0.5, 0.5]",,optimal
+inner,enumeration,0.2612861643391525,"[0.45, 0.55]",12.0,optimal
+inner,MILP,0.2612861643391525,"[0.45, 0.55]",,optimal
+inner,cumulative LP,0.2612861643391525,"[0.45, 0.55]",,optimal
+inner,minimum cut,0.2612861643391525,"[0.45, 0.55]",,optimal
+outer,enumeration,0.18255908849207747,"[0.5, 0.5]",47.0,optimal
+outer,MILP,0.18255908849207747,"[0.5, 0.5]",,optimal
+outer,cumulative LP,0.18255908849207747,"[0.5, 0.5]",,optimal
+outer,minimum cut,0.18255908849207747,"[0.5, 0.5]",,optimal

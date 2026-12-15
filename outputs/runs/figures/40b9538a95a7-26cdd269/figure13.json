@@ -1,0 +1,7 @@
+{
+  "caption": "Completed one-domain two-group benchmarks. RSS is the process-lifetime high-water mark and includes earlier allocations. Counts refer to the largest solved closure subproblem.",
+  "classification": "Synthetic numerical result",
+  "experiment": "E07",
+  "source": "figure13.csv",
+  "source_sha256": "f10062fbefb051c99e54106098d7c56252c5648b7a2d9b44d69c6bc1994dd1bc"
+}

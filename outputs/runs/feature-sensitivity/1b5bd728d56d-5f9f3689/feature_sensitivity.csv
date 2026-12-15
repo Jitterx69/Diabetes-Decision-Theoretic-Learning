@@ -1,0 +1,4 @@
+feature_set,features,status,lower,upper,gap
+with_comorbidities,"age, bmi, general_health, exercise, smoking, heart, stroke",certified feasibility,0.318714823574127,0.3451652255327912,0.026450401958664216
+without_comorbidities,"age, bmi, general_health, exercise, smoking",certified feasibility,0.32219379482189625,0.34865247828082224,0.02645868345892599
+without_general_health,"age, bmi, exercise, smoking",certified feasibility,0.36254941386790834,0.3904135128677119,0.027864098999803577

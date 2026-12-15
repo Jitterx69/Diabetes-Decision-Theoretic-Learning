@@ -1,0 +1,7 @@
+{
+  "caption": "All 441 deterministic threshold pairs. Filled blue points meet the population constraints. The star identifies the minimax optimum at the reference policy.",
+  "classification": "Synthetic numerical result",
+  "experiment": "E05/E09",
+  "source": "figure03.csv",
+  "source_sha256": "d8dbbd9c57214d1d5832c379ffcb33b4ccd5306b18da82cd7042056363b2ea1d"
+}

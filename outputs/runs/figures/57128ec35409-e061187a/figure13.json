@@ -1,0 +1,7 @@
+{
+  "caption": "Measured runtime for completed single-domain two-group benchmark instances. Trial files include timeouts and budget exclusions.",
+  "classification": "Synthetic numerical result",
+  "experiment": "E07",
+  "source": "figure13.csv",
+  "source_sha256": "50edc85bd54101e5c5b3f1fff5523eda7e0b27b94e953389a244aeadc490796f"
+}

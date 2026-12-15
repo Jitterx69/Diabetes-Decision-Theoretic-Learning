@@ -1,0 +1,3 @@
+year,n,gamma_status,association_ratio,log_ratio_se,lower,upper,variance_status,condition_number
+2015,340969,-0.3333757239672512,0.7165009370010941,0.07937804618188617,0.6132658842146019,0.837114220662892,stratified PSU linearization,194.39522376835083
+2019,340284,-0.2773913112217979,0.7577579199098324,,,,Singleton design stratum needs documented treatment,172.14885412202474

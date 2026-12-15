@@ -1,0 +1,59 @@
+{
+  "status": "certified feasibility",
+  "requirements": {
+    "a": 0.5,
+    "b": 0.6,
+    "delta": 0.15,
+    "penalty": 0.1,
+    "ref": 0.224
+  },
+  "lower": {
+    "indices": [
+      58,
+      221,
+      223
+    ],
+    "objective": 0.318714823574127,
+    "status": "optimal",
+    "diagnostics": {
+      "violation": 0.0,
+      "levels": 1685,
+      "subproblems": 362,
+      "rejected": 266,
+      "build_seconds": 0.2908795250041294,
+      "solve_seconds": 1.5118078429622983,
+      "max_nodes": 254,
+      "max_hard_arcs": 343
+    }
+  },
+  "upper": {
+    "indices": [
+      33,
+      167,
+      222
+    ],
+    "objective": 0.3451652255327912,
+    "status": "optimal",
+    "diagnostics": {
+      "violation": 0.0,
+      "levels": 1671,
+      "subproblems": 311,
+      "rejected": 176,
+      "build_seconds": 0.27480354601721046,
+      "solve_seconds": 1.8200644599965017,
+      "max_nodes": 205,
+      "max_hard_arcs": 335
+    }
+  },
+  "gap": 0.026450401958664216,
+  "interpretation": "Conditional i.i.d. working model only. Complex survey sampling and fitted-score assumptions require separate assessment.",
+  "training_path": "outputs/runs/feature-sensitivity/1b5bd728d56d-5f9f3689/with_comorbidities",
+  "model_digest": "ddb33f2de9139377b030d69be803be2d1c821a034d10810a4cf5aff56cd5f62a",
+  "score_digest": "9e85b45d35e8d82bc26fc3031a4781c6a095beb03ad2c0a7f6595038fc9fbd31",
+  "thresholds": [
+    0.033,
+    0.167,
+    0.222
+  ],
+  "matched": 0.168
+}

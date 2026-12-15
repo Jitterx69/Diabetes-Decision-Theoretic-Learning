@@ -1,0 +1,20 @@
+| architecture   | family   |   oof_log_loss | selected   |
+|:---------------|:---------|---------------:|:-----------|
+| majority       | identity |       5.48295  | False      |
+| majority       | sigmoid  |       0.426368 | True       |
+| majority       | isotonic |       0.426368 | False      |
+| prevalence     | identity |       0.426368 | True       |
+| prevalence     | sigmoid  |       0.426368 | False      |
+| prevalence     | isotonic |       0.426368 | False      |
+| tree           | identity |       0.347385 | True       |
+| tree           | sigmoid  |       0.354719 | False      |
+| tree           | isotonic |       0.347535 | False      |
+| rf             | identity |       0.347305 | True       |
+| rf             | sigmoid  |       0.354687 | False      |
+| rf             | isotonic |       0.347893 | False      |
+| mlp            | identity |       0.344617 | True       |
+| mlp            | sigmoid  |       0.352647 | False      |
+| mlp            | isotonic |       0.344886 | False      |
+| stack          | identity |       0.351295 | False      |
+| stack          | sigmoid  |       0.362884 | False      |
+| stack          | isotonic |       0.345407 | True       |

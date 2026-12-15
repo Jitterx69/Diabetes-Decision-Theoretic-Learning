@@ -1,0 +1,3 @@
+| message                                                         |
+|:----------------------------------------------------------------|
+| Optimization terminated successfully. (HiGHS Status 7: Optimal) |

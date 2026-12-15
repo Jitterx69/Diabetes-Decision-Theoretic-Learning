@@ -1,0 +1,4 @@
+architecture,family,oof_log_loss,selected
+xgb,identity,0.3668772219390667,True
+xgb,sigmoid,0.37232223535999676,False
+xgb,isotonic,0.3673174952941011,False

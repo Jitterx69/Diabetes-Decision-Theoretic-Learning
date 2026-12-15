@@ -1,0 +1,7 @@
+{
+  "caption": "Analytical prevalence shift at the operating point given in the configuration. Sensitivity, specificity and their mean remain fixed.",
+  "classification": "Analytical mathematical result",
+  "experiment": "E05/E09",
+  "source": "figure06.csv",
+  "source_sha256": "dfeb18ff661dfaf2fcd7d3a3e52f4e4dc8b7b4989b32b3be7c178a1ea3b659d8"
+}

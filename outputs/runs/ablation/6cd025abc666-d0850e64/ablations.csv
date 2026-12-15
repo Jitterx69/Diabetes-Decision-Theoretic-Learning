@@ -1,0 +1,11 @@
+policy,status,objective,indices
+B5 empirical constrained,optimal,0.3349016315805285,"(50, 215, 237)"
+B6 conservative shared,infeasible,,None
+B7 conservative grouped,optimal,0.34865247828082224,"(35, 175, 227)"
+No sensitivity floor,optimal,0.34865247828082224,"(35, 175, 227)"
+No specificity floor,optimal,0.34865247828082224,"(35, 175, 227)"
+No disparity cap,optimal,0.34720606130750525,"(35, 218, 223)"
+No regularization,optimal,0.3402428016724941,"(29, 125, 237)"
+Single development domain 0,optimal,0.33952182410895065,"(39, 186, 229)"
+Single development domain 1,optimal,0.34800946833916074,"(35, 195, 237)"
+Raw score same numerical grid,optimal,0.34865247828082224,"(35, 175, 227)"

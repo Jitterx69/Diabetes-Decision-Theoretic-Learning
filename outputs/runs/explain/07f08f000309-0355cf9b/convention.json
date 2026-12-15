@@ -1,0 +1,8 @@
+{
+  "scale": "XGBoost raw log odds",
+  "dependence": "tree_path_dependent",
+  "background": "training tree path cover",
+  "seed": 42,
+  "rows": 3000,
+  "permutation_metric": "average precision on historical held-out sample"
+}

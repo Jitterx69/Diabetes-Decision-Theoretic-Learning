@@ -1,0 +1,7 @@
+{
+  "caption": "Operating points for the evaluated baselines. Colour indicates sensitivity disparity. Points describe this policy set only.",
+  "classification": "Newly computed empirical result",
+  "experiment": "E05/E09",
+  "source": "figure10.csv",
+  "source_sha256": "bc5dd50ea47a53b7bb127114727fa5a558dc2506002ccb4e30da6555a87c5be5"
+}

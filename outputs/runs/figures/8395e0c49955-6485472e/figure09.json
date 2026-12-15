@@ -1,0 +1,7 @@
+{
+  "caption": "Sensitivity (blue) and specificity (orange) on the policy partition with working-model DKW bands, floors and selected thresholds.",
+  "classification": "Newly computed empirical result",
+  "experiment": "E05",
+  "source": "figure09.csv",
+  "source_sha256": "7e363e3ee7b24e4424049741795f0122e237c25d1b23c953bae3b980a5eef7e7"
+}

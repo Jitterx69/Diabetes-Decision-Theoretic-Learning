@@ -1,0 +1,498 @@
+{
+  "command": "figures",
+  "profile": "development",
+  "configurations": {
+    "calibration": {
+      "families": [
+        "identity",
+        "sigmoid",
+        "isotonic"
+      ],
+      "ridge": 0.0001,
+      "folds": 3,
+      "bins": 10,
+      "seed": 42
+    },
+    "cohort_harmonization": {
+      "years": [
+        2015,
+        2019,
+        2023
+      ],
+      "development": [
+        2015,
+        2019
+      ],
+      "external": 2023,
+      "partition_seed": 271828,
+      "partition_fractions": {
+        "train": 0.4,
+        "tune": 0.1,
+        "calibrate": 0.1,
+        "policy": 0.3,
+        "internal": 0.1
+      },
+      "duplicate_policy": "preserve",
+      "response": "combined",
+      "geography": "50 states and DC present in all years",
+      "dictionary": {
+        "combined": {
+          "source": [
+            "DIABETE3",
+            "DIABETE4",
+            "DIABETE4"
+          ],
+          "coding": "combined",
+          "question": "Ever told you have diabetes",
+          "valid": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "age": {
+          "source": [
+            "_AGEG5YR",
+            "_AGEG5YR",
+            "_AGEG5YR"
+          ],
+          "coding": "identity",
+          "valid_range": [
+            1,
+            13
+          ],
+          "question": "Five-year age band with 18\u201324 and 80+ end categories"
+        },
+        "bmi": {
+          "source": [
+            "_BMI5",
+            "_BMI5",
+            "_BMI5"
+          ],
+          "coding": "hundredths",
+          "valid_range": [
+            1,
+            9999
+          ],
+          "question": "Calculated body mass index in hundredths of kg/m\u00b2"
+        },
+        "general_health": {
+          "source": [
+            "GENHLTH",
+            "GENHLTH",
+            "GENHLTH"
+          ],
+          "coding": "identity",
+          "valid": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "question": "General health from excellent to poor"
+        },
+        "exercise": {
+          "source": [
+            "EXERANY2",
+            "EXERANY2",
+            "EXERANY2"
+          ],
+          "coding": "yes_no",
+          "valid": [
+            1,
+            2
+          ],
+          "question": "Leisure physical activity during past month"
+        },
+        "smoking": {
+          "source": [
+            "SMOKE100",
+            "SMOKE100",
+            "SMOKE100"
+          ],
+          "coding": "yes_no",
+          "valid": [
+            1,
+            2
+          ],
+          "question": "Smoked at least 100 cigarettes in lifetime"
+        },
+        "sex": {
+          "source": [
+            "SEX",
+            "SEXVAR",
+            "SEXVAR"
+          ],
+          "coding": "identity",
+          "valid": [
+            1,
+            2
+          ],
+          "question": "Recorded male or female category",
+          "compatibility": "auditing only due to changes in ascertainment"
+        },
+        "heart": {
+          "source": [
+            "_MICHD",
+            "_MICHD",
+            "_MICHD"
+          ],
+          "coding": "yes_no",
+          "valid": [
+            1,
+            2
+          ],
+          "question": "Reported MI or coronary heart disease"
+        },
+        "stroke": {
+          "source": [
+            "CVDSTRK3",
+            "CVDSTRK3",
+            "CVDSTRK3"
+          ],
+          "coding": "yes_no",
+          "valid": [
+            1,
+            2
+          ],
+          "question": "Ever told you had a stroke"
+        },
+        "weight": {
+          "source": [
+            "_LLCPWT",
+            "_LLCPWT",
+            "_LLCPWT"
+          ],
+          "coding": "positive"
+        },
+        "stratum": {
+          "source": [
+            "_STSTR",
+            "_STSTR",
+            "_STSTR"
+          ],
+          "coding": "positive"
+        },
+        "psu": {
+          "source": [
+            "_PSU",
+            "_PSU",
+            "_PSU"
+          ],
+          "coding": "positive"
+        },
+        "state": {
+          "source": [
+            "_STATE",
+            "_STATE",
+            "_STATE"
+          ],
+          "coding": "positive"
+        }
+      },
+      "features": [
+        "age",
+        "bmi",
+        "general_health",
+        "exercise",
+        "smoking"
+      ]
+    },
+    "decision_constraints": {
+      "alpha": 0.05,
+      "a": 0.5,
+      "b": 0.6,
+      "delta": 0.15,
+      "penalty": 0.1,
+      "reference_specificity": 0.8,
+      "grid_intervals": 1000,
+      "all_negative": true,
+      "domain_weighting": "equal"
+    },
+    "historical_replication": {
+      "dataset": "diabetes_binary_health_indicators_BRFSS2015.csv",
+      "seed": 42,
+      "threshold_min": 0.05,
+      "threshold_max": 0.95,
+      "threshold_step": 0.01,
+      "folds": 5,
+      "targets": {
+        "initial": 253680,
+        "removed": 24206,
+        "retained": 229474,
+        "negative": 194377,
+        "positive": 35097,
+        "train": 137684,
+        "validation": 45895,
+        "test": 45895
+      },
+      "features": [
+        "HighBP",
+        "HighChol",
+        "CholCheck",
+        "BMI",
+        "Smoker",
+        "Stroke",
+        "HeartDiseaseorAttack",
+        "PhysActivity",
+        "Fruits",
+        "Veggies",
+        "HvyAlcoholConsump",
+        "AnyHealthcare",
+        "NoDocbcCost",
+        "GenHlth",
+        "MentHlth",
+        "PhysHlth",
+        "DiffWalk",
+        "Sex",
+        "Age",
+        "Education",
+        "Income"
+      ]
+    },
+    "model_search": {
+      "primary": "xgb",
+      "secondary": [
+        "lr",
+        "lgb"
+      ],
+      "max_candidates": 30,
+      "seed": 42,
+      "metric": "average_precision",
+      "search": {
+        "lr": {
+          "C": [
+            0.25,
+            1,
+            4
+          ]
+        },
+        "xgb": {
+          "max_depth": [
+            3,
+            5
+          ],
+          "learning_rate": [
+            0.03,
+            0.05
+          ],
+          "n_estimators": [
+            150,
+            300
+          ]
+        },
+        "lgb": {
+          "num_leaves": [
+            15,
+            31
+          ],
+          "learning_rate": [
+            0.03,
+            0.05
+          ]
+        }
+      },
+      "architectures": [
+        "majority",
+        "prevalence",
+        "lr",
+        "tree",
+        "rf",
+        "xgb",
+        "lgb",
+        "mlp",
+        "stack"
+      ]
+    },
+    "monte_carlo": {
+      "seed": 20261214,
+      "P": [
+        [
+          2,
+          3
+        ],
+        [
+          1.8,
+          2.7
+        ]
+      ],
+      "Q": [
+        [
+          3,
+          2.5
+        ],
+        [
+          2.7,
+          2.3
+        ]
+      ],
+      "grid_intervals": 20,
+      "requirements": {
+        "a": 0.6,
+        "b": 0.6,
+        "delta": 0.15,
+        "penalty": 0.1,
+        "ref": 0.5
+      },
+      "analytical_n": 2000,
+      "analytical_alpha": 0.05,
+      "illustrative_prevalence_point": [
+        0.75,
+        0.875
+      ],
+      "scenarios": [
+        "principal",
+        "boundary",
+        "no_interior",
+        "incompatible",
+        "imbalanced",
+        "quantized",
+        "shape",
+        "heterogeneous"
+      ],
+      "profiles": {
+        "smoke": {
+          "replications": 8,
+          "samples": [
+            100,
+            2000
+          ],
+          "alphas": [
+            0.05
+          ]
+        },
+        "development": {
+          "replications": 64,
+          "samples": [
+            100,
+            500,
+            2000
+          ],
+          "alphas": [
+            0.05
+          ]
+        },
+        "publication": {
+          "replications": 1000,
+          "samples": [
+            100,
+            250,
+            500,
+            1000,
+            2000,
+            5000,
+            10000
+          ],
+          "alphas": [
+            0.01,
+            0.05,
+            0.1
+          ]
+        }
+      },
+      "benchmark": {
+        "smoke": {
+          "E": [
+            2
+          ],
+          "G": [
+            2
+          ],
+          "K": [
+            21
+          ],
+          "repeats": 2,
+          "seconds": 15
+        },
+        "development": {
+          "E": [
+            1,
+            2
+          ],
+          "G": [
+            2,
+            3
+          ],
+          "K": [
+            11,
+            21
+          ],
+          "repeats": 3,
+          "seconds": 25
+        },
+        "publication": {
+          "E": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "G": [
+            2,
+            3,
+            6,
+            10,
+            20
+          ],
+          "K": [
+            21,
+            101,
+            501,
+            1001
+          ],
+          "repeats": 5,
+          "seconds": 120
+        }
+      }
+    },
+    "sensitivity": {
+      "features": {
+        "with_comorbidities": [
+          "age",
+          "bmi",
+          "general_health",
+          "exercise",
+          "smoking",
+          "heart",
+          "stroke"
+        ],
+        "without_comorbidities": [
+          "age",
+          "bmi",
+          "general_health",
+          "exercise",
+          "smoking"
+        ],
+        "without_general_health": [
+          "age",
+          "bmi",
+          "exercise",
+          "smoking"
+        ]
+      }
+    },
+    "statistical_analysis": {
+      "alpha": 0.05,
+      "sensitivity_budget": 0.025,
+      "specificity_budget": 0.025,
+      "equivalence": 0.02,
+      "effect_target": 0.1,
+      "adequacy_margin": 0.15,
+      "permutation_repeats": 5,
+      "shap_sample": 3000,
+      "background_sample": 100,
+      "explain_seed": 42,
+      "reference_distribution": "pooled retained historical cohort"
+    }
+  },
+  "options": {
+    "models": null,
+    "extended": false,
+    "source": null,
+    "dataset": "all",
+    "local": null,
+    "budget": 90
+  }
+}

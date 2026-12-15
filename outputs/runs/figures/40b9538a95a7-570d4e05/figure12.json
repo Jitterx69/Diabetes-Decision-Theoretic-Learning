@@ -1,0 +1,7 @@
+{
+  "caption": "Principal beta-law simulation at nominal failure probability 0.05. Bands give pointwise exact binomial intervals for event frequencies.",
+  "classification": "Monte Carlo simulation result",
+  "experiment": "E06",
+  "source": "figure12.csv",
+  "source_sha256": "0f0c4200740416423bcc72a14229d20c07c6ccc58054e49c5a4af7416e0675e9"
+}
