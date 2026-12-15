@@ -1,0 +1,17 @@
+seed: 20261214
+P: [[2, 3], [1.8, 2.7]]
+Q: [[3, 2.5], [2.7, 2.3]]
+grid_intervals: 20
+requirements: {a: 0.60, b: 0.60, delta: 0.15, penalty: 0.10, ref: 0.50}
+analytical_n: 2000
+analytical_alpha: 0.05
+illustrative_prevalence_point: [0.75, 0.875]
+scenarios: [principal, boundary, no_interior, incompatible, imbalanced, quantized, shape, heterogeneous]
+profiles:
+  smoke: {replications: 8, samples: [100, 2000], alphas: [0.05]}
+  development: {replications: 64, samples: [100, 500, 2000], alphas: [0.05]}
+  publication: {replications: 1000, samples: [100, 250, 500, 1000, 2000, 5000, 10000], alphas: [0.01, 0.05, 0.10]}
+benchmark:
+  smoke: {E: [2], G: [2], K: [21], repeats: 2, seconds: 15}
+  development: {E: [1, 2], G: [2, 3], K: [11, 21], repeats: 3, seconds: 25}
+  publication: {E: [1,2,3,5], G: [2,3,6,10,20], K: [21,101,501,1001], repeats: 5, seconds: 120}

@@ -1,0 +1,280 @@
+table,configuration,row_label,field,manuscript_value
+1,initial,Logistic Regression,Accuracy,0.7693
+1,initial,Logistic Regression,Precision,0.3602
+1,initial,Logistic Regression,Recall,0.6548
+1,initial,Logistic Regression,F1-score,0.4648
+1,initial,Logistic Regression,ROC-AUC,0.8106
+1,initial,Logistic Regression,PR-AUC,0.4121
+1,initial,Decision Tree,Accuracy,0.7718
+1,initial,Decision Tree,Precision,0.3596
+1,initial,Decision Tree,Recall,0.6297
+1,initial,Decision Tree,F1-score,0.4577
+1,initial,Decision Tree,ROC-AUC,0.7997
+1,initial,Decision Tree,PR-AUC,0.4160
+1,initial,Random Forest,Accuracy,0.7925
+1,initial,Random Forest,Precision,0.3847
+1,initial,Random Forest,Recall,0.5947
+1,initial,Random Forest,F1-score,0.4672
+1,initial,Random Forest,ROC-AUC,0.8118
+1,initial,Random Forest,PR-AUC,0.4303
+1,initial,XGBoost,Accuracy,0.7921
+1,initial,XGBoost,Precision,0.3873
+1,initial,XGBoost,Recall,0.6182
+1,initial,XGBoost,F1-score,0.4763
+1,initial,XGBoost,ROC-AUC,0.8200
+1,initial,XGBoost,PR-AUC,0.4485
+1,initial,Hybrid Stacking,Accuracy,0.7898
+1,initial,Hybrid Stacking,Precision,0.3827
+1,initial,Hybrid Stacking,Recall,0.6103
+1,initial,Hybrid Stacking,F1-score,0.4704
+1,initial,Hybrid Stacking,ROC-AUC,0.8165
+1,initial,Hybrid Stacking,PR-AUC,0.4416
+2,extended,Logistic Regression,Thr.,0.21
+2,extended,Logistic Regression,Accuracy,0.7753
+2,extended,Logistic Regression,Precision,0.3661
+2,extended,Logistic Regression,Recall,0.6413
+2,extended,Logistic Regression,F1-score,0.4661
+2,extended,Logistic Regression,ROC-AUC,0.8103
+2,extended,Logistic Regression,PR-AUC,0.4141
+2,extended,Decision Tree,Thr.,0.22
+2,extended,Decision Tree,Accuracy,0.7861
+2,extended,Decision Tree,Precision,0.3739
+2,extended,Decision Tree,Recall,0.5911
+2,extended,Decision Tree,F1-score,0.4581
+2,extended,Decision Tree,ROC-AUC,0.8001
+2,extended,Decision Tree,PR-AUC,0.4075
+2,extended,Random Forest,Thr.,0.23
+2,extended,Random Forest,Accuracy,0.7841
+2,extended,Random Forest,Precision,0.3778
+2,extended,Random Forest,Recall,0.6357
+2,extended,Random Forest,F1-score,0.4739
+2,extended,Random Forest,ROC-AUC,0.8159
+2,extended,Random Forest,PR-AUC,0.4415
+2,extended,XGBoost,Thr.,0.24
+2,extended,XGBoost,Accuracy,0.7915
+2,extended,XGBoost,Precision,0.3873
+2,extended,XGBoost,Recall,0.6237
+2,extended,XGBoost,F1-score,0.4779
+2,extended,XGBoost,ROC-AUC,0.8194
+2,extended,XGBoost,PR-AUC,0.4470
+2,extended,Hybrid Stacking,Thr.,0.18
+2,extended,Hybrid Stacking,Accuracy,0.7857
+2,extended,Hybrid Stacking,Precision,0.3808
+2,extended,Hybrid Stacking,Recall,0.6410
+2,extended,Hybrid Stacking,F1-score,0.4777
+2,extended,Hybrid Stacking,ROC-AUC,0.8194
+2,extended,Hybrid Stacking,PR-AUC,0.4473
+2,extended,LightGBM,Thr.,0.25
+2,extended,LightGBM,Accuracy,0.7967
+2,extended,LightGBM,Precision,0.3933
+2,extended,LightGBM,Recall,0.6069
+2,extended,LightGBM,F1-score,0.4773
+2,extended,LightGBM,ROC-AUC,0.8185
+2,extended,LightGBM,PR-AUC,0.4445
+2,extended,MLP,Thr.,0.24
+2,extended,MLP,Accuracy,0.7823
+2,extended,MLP,Precision,0.3750
+2,extended,MLP,Recall,0.6347
+2,extended,MLP,F1-score,0.4714
+2,extended,MLP,ROC-AUC,0.8169
+2,extended,MLP,PR-AUC,0.4379
+3,extended,Logistic Regression,ROC-AUC,0.8054 ± 0.0022
+3,extended,Logistic Regression,PR-AUC,0.4034 ± 0.0044
+3,extended,Logistic Regression,F1 at threshold 0.5,0.2268 ± 0.0078
+3,extended,Decision Tree,ROC-AUC,0.7951 ± 0.0023
+3,extended,Decision Tree,PR-AUC,0.3948 ± 0.0042
+3,extended,Decision Tree,F1 at threshold 0.5,0.1742 ± 0.0201
+3,extended,Random Forest,ROC-AUC,0.8102 ± 0.0022
+3,extended,Random Forest,PR-AUC,0.4254 ± 0.0036
+3,extended,Random Forest,F1 at threshold 0.5,0.1742 ± 0.0080
+3,extended,XGBoost,ROC-AUC,0.8146 ± 0.0022
+3,extended,XGBoost,PR-AUC,0.4301 ± 0.0055
+3,extended,XGBoost,F1 at threshold 0.5,0.2426 ± 0.0069
+3,extended,LightGBM,ROC-AUC,0.8132 ± 0.0022
+3,extended,LightGBM,PR-AUC,0.4267 ± 0.0054
+3,extended,LightGBM,F1 at threshold 0.5,0.2374 ± 0.0065
+3,extended,MLP,ROC-AUC,0.8110 ± 0.0021
+3,extended,MLP,PR-AUC,0.4225 ± 0.0072
+3,extended,MLP,F1 at threshold 0.5,0.2321 ± 0.0211
+4,extended,XGBoost,Strategy,None
+4,extended,XGBoost,Threshold,0.50
+4,extended,XGBoost,Precision,0.5951
+4,extended,XGBoost,Recall,0.1636
+4,extended,XGBoost,F1-score,0.2566
+4,extended,XGBoost,ROC-AUC,0.8194
+4,extended,XGBoost,Strategy,None
+4,extended,XGBoost,Threshold,0.24 (tuned)
+4,extended,XGBoost,Precision,0.3873
+4,extended,XGBoost,Recall,0.6237
+4,extended,XGBoost,F1-score,0.4779
+4,extended,XGBoost,ROC-AUC,0.8194
+4,extended,XGBoost,Strategy,Class weight
+4,extended,XGBoost,Threshold,0.50
+4,extended,XGBoost,Precision,0.3183
+4,extended,XGBoost,Recall,0.7900
+4,extended,XGBoost,F1-score,0.4537
+4,extended,XGBoost,ROC-AUC,0.8188
+4,extended,XGBoost,Strategy,Class weight
+4,extended,XGBoost,Threshold,0.63 (tuned)
+4,extended,XGBoost,Precision,0.3827
+4,extended,XGBoost,Recall,0.6250
+4,extended,XGBoost,F1-score,0.4748
+4,extended,XGBoost,ROC-AUC,0.8188
+4,extended,XGBoost,Strategy,Undersampling
+4,extended,XGBoost,Threshold,0.50
+4,extended,XGBoost,Precision,0.3159
+4,extended,XGBoost,Recall,0.7920
+4,extended,XGBoost,F1-score,0.4516
+4,extended,XGBoost,ROC-AUC,0.8180
+4,extended,XGBoost,Strategy,Undersampling
+4,extended,XGBoost,Threshold,0.62 (tuned)
+4,extended,XGBoost,Precision,0.3744
+4,extended,XGBoost,Recall,0.6485
+4,extended,XGBoost,F1-score,0.4747
+4,extended,XGBoost,ROC-AUC,0.8180
+4,extended,XGBoost,Strategy,SMOTE
+4,extended,XGBoost,Threshold,0.50
+4,extended,XGBoost,Precision,0.5586
+4,extended,XGBoost,Recall,0.2059
+4,extended,XGBoost,F1-score,0.3009
+4,extended,XGBoost,ROC-AUC,0.8166
+4,extended,XGBoost,Strategy,SMOTE
+4,extended,XGBoost,Threshold,0.28 (tuned)
+4,extended,XGBoost,Precision,0.3854
+4,extended,XGBoost,Recall,0.6005
+4,extended,XGBoost,F1-score,0.4695
+4,extended,XGBoost,ROC-AUC,0.8166
+4,extended,Logistic Reg.,Strategy,None
+4,extended,Logistic Reg.,Threshold,0.50
+4,extended,Logistic Reg.,Precision,0.5408
+4,extended,Logistic Reg.,Recall,0.1520
+4,extended,Logistic Reg.,F1-score,0.2373
+4,extended,Logistic Reg.,ROC-AUC,0.8103
+4,extended,Logistic Reg.,Strategy,None
+4,extended,Logistic Reg.,Threshold,0.21 (tuned)
+4,extended,Logistic Reg.,Precision,0.3661
+4,extended,Logistic Reg.,Recall,0.6413
+4,extended,Logistic Reg.,F1-score,0.4661
+4,extended,Logistic Reg.,ROC-AUC,0.8103
+4,extended,Logistic Reg.,Strategy,Class weight
+4,extended,Logistic Reg.,Threshold,0.50
+4,extended,Logistic Reg.,Precision,0.3178
+4,extended,Logistic Reg.,Recall,0.7595
+4,extended,Logistic Reg.,F1-score,0.4481
+4,extended,Logistic Reg.,ROC-AUC,0.8106
+4,extended,Logistic Reg.,Strategy,Class weight
+4,extended,Logistic Reg.,Threshold,0.59 (tuned)
+4,extended,Logistic Reg.,Precision,0.3596
+4,extended,Logistic Reg.,Recall,0.6527
+4,extended,Logistic Reg.,F1-score,0.4637
+4,extended,Logistic Reg.,ROC-AUC,0.8106
+4,extended,Logistic Reg.,Strategy,Undersampling
+4,extended,Logistic Reg.,Threshold,0.50
+4,extended,Logistic Reg.,Precision,0.3184
+4,extended,Logistic Reg.,Recall,0.7604
+4,extended,Logistic Reg.,F1-score,0.4488
+4,extended,Logistic Reg.,ROC-AUC,0.8105
+4,extended,Logistic Reg.,Strategy,Undersampling
+4,extended,Logistic Reg.,Threshold,0.58 (tuned)
+4,extended,Logistic Reg.,Precision,0.3558
+4,extended,Logistic Reg.,Recall,0.6639
+4,extended,Logistic Reg.,F1-score,0.4633
+4,extended,Logistic Reg.,ROC-AUC,0.8105
+4,extended,Logistic Reg.,Strategy,SMOTE
+4,extended,Logistic Reg.,Threshold,0.50
+4,extended,Logistic Reg.,Precision,0.3181
+4,extended,Logistic Reg.,Recall,0.7552
+4,extended,Logistic Reg.,F1-score,0.4476
+4,extended,Logistic Reg.,ROC-AUC,0.8084
+4,extended,Logistic Reg.,Strategy,SMOTE
+4,extended,Logistic Reg.,Threshold,0.62 (tuned)
+4,extended,Logistic Reg.,Precision,0.3712
+4,extended,Logistic Reg.,Recall,0.6152
+4,extended,Logistic Reg.,F1-score,0.4630
+4,extended,Logistic Reg.,ROC-AUC,0.8084
+5,extended,XGBoost vs Logistic Regression,AUC (XGBoost),0.8194
+5,extended,XGBoost vs Logistic Regression,AUC (other),0.8103
+5,extended,XGBoost vs Logistic Regression,AUC difference,0.0090
+5,extended,XGBoost vs Logistic Regression,DeLong p,< 0.001
+5,extended,XGBoost vs Logistic Regression,McNemar p,< 0.001
+5,extended,XGBoost vs Decision Tree,AUC (XGBoost),0.8194
+5,extended,XGBoost vs Decision Tree,AUC (other),0.8001
+5,extended,XGBoost vs Decision Tree,AUC difference,0.0192
+5,extended,XGBoost vs Decision Tree,DeLong p,< 0.001
+5,extended,XGBoost vs Decision Tree,McNemar p,< 0.001
+5,extended,XGBoost vs Random Forest,AUC (XGBoost),0.8194
+5,extended,XGBoost vs Random Forest,AUC (other),0.8159
+5,extended,XGBoost vs Random Forest,AUC difference,0.0035
+5,extended,XGBoost vs Random Forest,DeLong p,< 0.001
+5,extended,XGBoost vs Random Forest,McNemar p,< 0.001
+5,extended,XGBoost vs Hybrid Stacking,AUC (XGBoost),0.8194
+5,extended,XGBoost vs Hybrid Stacking,AUC (other),0.8194
+5,extended,XGBoost vs Hybrid Stacking,AUC difference,0.0000
+5,extended,XGBoost vs Hybrid Stacking,DeLong p,0.963
+5,extended,XGBoost vs Hybrid Stacking,McNemar p,< 0.001
+5,extended,XGBoost vs LightGBM,AUC (XGBoost),0.8194
+5,extended,XGBoost vs LightGBM,AUC (other),0.8185
+5,extended,XGBoost vs LightGBM,AUC difference,0.0009
+5,extended,XGBoost vs LightGBM,DeLong p,0.007
+5,extended,XGBoost vs LightGBM,McNemar p,< 0.001
+5,extended,XGBoost vs MLP,AUC (XGBoost),0.8194
+5,extended,XGBoost vs MLP,AUC (other),0.8169
+5,extended,XGBoost vs MLP,AUC difference,0.0025
+5,extended,XGBoost vs MLP,DeLong p,< 0.001
+5,extended,XGBoost vs MLP,McNemar p,< 0.001
+6,extended,Female,N,"25,531"
+6,extended,Female,Positive rate,0.1421
+6,extended,Female,ROC-AUC,0.8306
+6,extended,Female,Recall,0.6181
+6,extended,Female,Precision,0.3899
+6,extended,Female,F1-score,0.4782
+6,extended,Male,N,"20,364"
+6,extended,Male,Positive rate,0.1666
+6,extended,Male,ROC-AUC,0.8042
+6,extended,Male,Recall,0.6297
+6,extended,Male,Precision,0.3846
+6,extended,Male,F1-score,0.4775
+6,extended,Age 18-39,N,"7,012"
+6,extended,Age 18-39,Positive rate,0.0337
+6,extended,Age 18-39,ROC-AUC,0.8382
+6,extended,Age 18-39,Recall,0.2246
+6,extended,Age 18-39,Precision,0.3557
+6,extended,Age 18-39,F1-score,0.2753
+6,extended,Age 40-59,N,"16,140"
+6,extended,Age 40-59,Positive rate,0.1252
+6,extended,Age 40-59,ROC-AUC,0.8277
+6,extended,Age 40-59,Recall,0.5351
+6,extended,Age 40-59,Precision,0.3986
+6,extended,Age 40-59,F1-score,0.4569
+6,extended,Age 60+,N,"22,743"
+6,extended,Age 60+,Positive rate,0.2094
+6,extended,Age 60+,ROC-AUC,0.7684
+6,extended,Age 60+,Recall,0.6811
+6,extended,Age 60+,Precision,0.3842
+6,extended,Age 60+,F1-score,0.4913
+7,extended,Heart disease / heart attack,"Diabetes-positive, n (%)","7,856 of 35,097 (22.38%)"
+7,extended,Heart disease / heart attack,"Diabetes-negative, n (%)","15,857 of 194,377 (8.16%)"
+7,extended,Heart disease / heart attack,Crude OR (95% CI),3.25 (3.15-3.35)
+7,extended,Heart disease / heart attack,Adjusted OR (95% CI),1.78 (1.72-1.84)
+7,extended,Stroke,"Diabetes-positive, n (%)","3,268 of 35,097 (9.31%)"
+7,extended,Stroke,"Diabetes-negative, n (%)","7,016 of 194,377 (3.61%)"
+7,extended,Stroke,Crude OR (95% CI),2.74 (2.63-2.86)
+7,extended,Stroke,Adjusted OR (95% CI),1.69 (1.61-1.77)
+8,extended,18-39,Diabetes status,Negative
+8,extended,18-39,Heart disease / attack (%),1.01
+8,extended,18-39,Stroke (%),0.69
+8,extended,18-39,Diabetes status,Positive
+8,extended,18-39,Heart disease / attack (%),5.27
+8,extended,18-39,Stroke (%),3.20
+8,extended,40-59,Diabetes status,Negative
+8,extended,40-59,Heart disease / attack (%),4.45
+8,extended,40-59,Stroke (%),2.34
+8,extended,40-59,Diabetes status,Positive
+8,extended,40-59,Heart disease / attack (%),15.28
+8,extended,40-59,Stroke (%),7.23
+8,extended,60+,Diabetes status,Negative
+8,extended,60+,Heart disease / attack (%),13.84
+8,extended,60+,Stroke (%),5.74
+8,extended,60+,Diabetes status,Positive
+8,extended,60+,Heart disease / attack (%),26.22
+8,extended,60+,Stroke (%),10.49

@@ -1,0 +1,8 @@
+dataset: diabetes_binary_health_indicators_BRFSS2015.csv
+seed: 42
+threshold_min: 0.05
+threshold_max: 0.95
+threshold_step: 0.01
+folds: 5
+targets: {initial: 253680, removed: 24206, retained: 229474, negative: 194377, positive: 35097, train: 137684, validation: 45895, test: 45895}
+features: [HighBP, HighChol, CholCheck, BMI, Smoker, Stroke, HeartDiseaseorAttack, PhysActivity, Fruits, Veggies, HvyAlcoholConsump, AnyHealthcare, NoDocbcCost, GenHlth, MentHlth, PhysHlth, DiffWalk, Sex, Age, Education, Income]

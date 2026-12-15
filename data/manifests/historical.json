@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.kaggle.com/api/v1/datasets/download/alexteboul/diabetes-health-indicators-dataset",
+  "ingestion": "local",
+  "sha256": "ecbd65727a3b9b730bfd3ba547a181767522f1188fb16077e885945c1030f046",
+  "timestamp_utc": "2026-12-14T16:59:44.853364+00:00",
+  "members": [
+    "diabetes_012_health_indicators_BRFSS2015.csv",
+    "diabetes_binary_5050split_health_indicators_BRFSS2015.csv",
+    "diabetes_binary_health_indicators_BRFSS2015.csv"
+  ],
+  "bytes": 6324278
+}

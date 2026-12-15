@@ -1,0 +1,11 @@
+alpha: 0.05
+sensitivity_budget: 0.025
+specificity_budget: 0.025
+equivalence: 0.02
+effect_target: 0.10
+adequacy_margin: 0.15
+permutation_repeats: 5
+shap_sample: 3000
+background_sample: 100
+explain_seed: 42
+reference_distribution: pooled retained historical cohort

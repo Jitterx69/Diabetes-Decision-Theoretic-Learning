@@ -1,0 +1,23 @@
+years: [2015, 2019, 2023]
+development: [2015, 2019]
+external: 2023
+partition_seed: 271828
+partition_fractions: {train: 0.40, tune: 0.10, calibrate: 0.10, policy: 0.30, internal: 0.10}
+duplicate_policy: preserve
+response: combined
+geography: 50 states and DC present in all years
+dictionary:
+  combined: {source: [DIABETE3, DIABETE4, DIABETE4], coding: combined, question: Ever told you have diabetes, valid: [1, 2, 3, 4]}
+  age: {source: [_AGEG5YR, _AGEG5YR, _AGEG5YR], coding: identity, valid_range: [1, 13], question: Five-year age band with 18–24 and 80+ end categories}
+  bmi: {source: [_BMI5, _BMI5, _BMI5], coding: hundredths, valid_range: [1, 9999], question: Calculated body mass index in hundredths of kg/m²}
+  general_health: {source: [GENHLTH, GENHLTH, GENHLTH], coding: identity, valid: [1,2,3,4,5], question: General health from excellent to poor}
+  exercise: {source: [EXERANY2, EXERANY2, EXERANY2], coding: yes_no, valid: [1,2], question: Leisure physical activity during past month}
+  smoking: {source: [SMOKE100, SMOKE100, SMOKE100], coding: yes_no, valid: [1,2], question: Smoked at least 100 cigarettes in lifetime}
+  sex: {source: [SEX, SEXVAR, SEXVAR], coding: identity, valid: [1,2], question: Recorded male or female category, compatibility: auditing only due to changes in ascertainment}
+  heart: {source: [_MICHD, _MICHD, _MICHD], coding: yes_no, valid: [1,2], question: Reported MI or coronary heart disease}
+  stroke: {source: [CVDSTRK3, CVDSTRK3, CVDSTRK3], coding: yes_no, valid: [1,2], question: Ever told you had a stroke}
+  weight: {source: [_LLCPWT, _LLCPWT, _LLCPWT], coding: positive}
+  stratum: {source: [_STSTR, _STSTR, _STSTR], coding: positive}
+  psu: {source: [_PSU, _PSU, _PSU], coding: positive}
+  state: {source: [_STATE, _STATE, _STATE], coding: positive}
+features: [age, bmi, general_health, exercise, smoking]

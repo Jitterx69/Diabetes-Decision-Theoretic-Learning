@@ -1,0 +1,4 @@
+features:
+  with_comorbidities: [age, bmi, general_health, exercise, smoking, heart, stroke]
+  without_comorbidities: [age, bmi, general_health, exercise, smoking]
+  without_general_health: [age, bmi, exercise, smoking]

@@ -1,0 +1,10 @@
+{
+  "source_url": "https://www.cdc.gov/brfss/annual_data/2019/files/LLCP2019XPT.zip",
+  "ingestion": "local",
+  "sha256": "67f64f88ba45faf7c6e73341e75ee392e525c672fcadd5a6618bf5c4fffba304",
+  "timestamp_utc": "2026-12-14T16:59:49.998716+00:00",
+  "members": [
+    "LLCP2019.XPT "
+  ],
+  "bytes": 97972814
+}

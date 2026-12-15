@@ -1,0 +1,10 @@
+primary: xgb
+secondary: [lr, lgb]
+max_candidates: 30
+seed: 42
+metric: average_precision
+search:
+  lr: {C: [0.25, 1, 4]}
+  xgb: {max_depth: [3, 5], learning_rate: [0.03, 0.05], n_estimators: [150, 300]}
+  lgb: {num_leaves: [15, 31], learning_rate: [0.03, 0.05]}
+architectures: [majority, prevalence, lr, tree, rf, xgb, lgb, mlp, stack]

@@ -1,0 +1,10 @@
+{
+  "source_url": "https://www.cdc.gov/brfss/annual_data/2015/files/LLCP2015XPT.zip",
+  "ingestion": "local",
+  "sha256": "38bfd48c64b99328c67feac36cedfff6f2991d49e89c4ffd549083cb626764f0",
+  "timestamp_utc": "2026-12-14T16:59:47.427561+00:00",
+  "members": [
+    "LLCP2015.XPT "
+  ],
+  "bytes": 98843355
+}

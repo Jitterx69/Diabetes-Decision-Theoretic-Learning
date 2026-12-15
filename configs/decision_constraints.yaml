@@ -1,0 +1,9 @@
+alpha: 0.05
+a: 0.50
+b: 0.60
+delta: 0.15
+penalty: 0.10
+reference_specificity: 0.80
+grid_intervals: 1000
+all_negative: true
+domain_weighting: equal

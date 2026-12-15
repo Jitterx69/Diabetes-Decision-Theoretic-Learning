@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+data/raw/**/*zip
+data/processed/*.parquet
+data/harmonized/*.parquet
+outputs/runs/**/*.joblib
+outputs/runs/**/*.parquet
+
+outputs/runs/
+data/partitions/*.parquet
