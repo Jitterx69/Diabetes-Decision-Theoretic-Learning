@@ -54,3 +54,5 @@ The publication grid specifies eight scenarios, seven conditional sample sizes, 
 ## Reading the archive
 
 The results report and manifest are under `outputs/reports/`. Read figure JSON files for caption, experiment, source-data hash and classification. Figure-specific CSV, LaTeX insertion snippet and vector/raster exports share a filename stem. Ordinary tables export CSV, Markdown and LaTeX. Large structured score files use Parquet. Runtime figures depend on hardware and load.
+
+The downloadable ZIP includes the source, fitted estimators, development partition manifest, computed results and the current figure set. Raw survey archives and processed/harmonized raw-survey row tables are reacquired with `make data`. The archive retains metadata for superseded figure/report builds. Their earlier exports remain in the working repository. Check the portable release with `.venv/bin/python -m ddtl.verify` after setup.

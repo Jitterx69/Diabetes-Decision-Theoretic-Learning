@@ -297,20 +297,35 @@ def extended(out, runs):
             [path],
         )
     if "benchmark" in runs:
-        path = runs["benchmark"] / "benchmark_summary.csv"
-        d = pd.read_csv(path)
-        fig, ax = plt.subplots(figsize=(3.5, 2.7))
+        path = runs["benchmark"] / "benchmark_trials.csv"
+        trials = pd.read_csv(path)
+        d = (
+            trials.query("status=='optimal' and E==1 and G==2")
+            .groupby(["solver", "K"], as_index=False)
+            .agg(
+                seconds=("seconds", "median"),
+                process_peak_rss_kib=("process_peak_rss_kib", "max"),
+                nodes=("max_nodes", "max"),
+                hard_arcs=("max_hard_arcs", "max"),
+            )
+        )
+        fig, axes = plt.subplots(1, 3, figsize=(7.16, 2.65))
         for sol, fr in d.groupby("solver"):
-            f = fr.query("G==2 and E==1").sort_values("K")
-            if len(f):
-                ax.plot(f.K, f["median"], ".-", label=sol)
-        ax.set(xscale="log", yscale="log", xlabel="Threshold count", ylabel="Median elapsed seconds")
-        ax.legend(frameon=False, fontsize=6)
+            axes[0].plot(fr.K, fr.seconds, ".-", label=sol)
+            axes[1].plot(fr.K, fr.process_peak_rss_kib / 1024, ".-", label=sol)
+        axes[0].set(xscale="log", yscale="log", xlabel="Threshold count", ylabel="Median seconds")
+        axes[0].legend(frameon=False, fontsize=6)
+        axes[1].set(xscale="log", xlabel="Threshold count", ylabel="Process peak RSS (MiB)")
+        cut = d[d.solver == "cut"]
+        axes[2].plot(cut.K, cut.nodes, ".-", label="Nodes")
+        axes[2].plot(cut.K, cut.hard_arcs, ".-", label="Hard arcs")
+        axes[2].set(xscale="log", xlabel="Threshold count", ylabel="Largest closure graph")
+        axes[2].legend(frameon=False, fontsize=6)
         emit(
             13,
             d,
             fig,
-            "Measured runtime for completed single-domain two-group benchmark instances. Trial files include timeouts and budget exclusions.",
+            "Completed one-domain two-group benchmarks. RSS is the process-lifetime high-water mark and includes earlier allocations. Counts refer to the largest solved closure subproblem.",
             "Synthetic numerical result",
             "E07",
             [path],

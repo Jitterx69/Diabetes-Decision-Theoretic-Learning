@@ -1,0 +1,9 @@
+/workspace/work/venv/bin/python -m ruff check src tests
+All checks passed!
+/workspace/work/venv/bin/python -m pytest -q
+..................................                                       [100%]
+34 passed in 3.68s
+/workspace/work/venv/bin/python -m ddtl.cli smoke --profile smoke
+outputs/runs/smoke/81d34922f6a6-e0822c15
+/workspace/work/venv/bin/python -m ddtl.cli analytical --profile development
+outputs/runs/analytical/4fdb214e941c-8ac23045
